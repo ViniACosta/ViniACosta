@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/viniciusfalves-costa"><img src="https://img.shields.io/badge/LinkedIn-Vinicius%20Alves%20Costa-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/viniciusf-alves-costa/"><img src="https://img.shields.io/badge/LinkedIn-Vinicius%20Alves%20Costa-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:viniciusalves.pcosta@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <!-- TROQUE o link abaixo pelo da sua credencial no Credly (ou remova o <a>) -->
   <a href="COLE-AQUI-O-LINK-DO-CREDLY"><img src="https://img.shields.io/badge/ServiceNow-Certified%20System%20Administrator-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow Certified System Administrator"/></a>
