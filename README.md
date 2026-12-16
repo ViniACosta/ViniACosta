@@ -100,7 +100,6 @@ e, se quiser o card visual, descomente:
 - **ServiceNow Certified System Administrator (CSA)**
 - ServiceNow micro-certifications: Welcome to ServiceNow, UI Builder, Integration Hub
 - ServiceNow AI Agents (Now Assist)
-- "Virada ServiceNow" Bootcamp (4Matt Tecnologia)
 - ServiceNow University learning path: Administration, Scripting, Application Development, Platform Implementation, Flow Designer, IntegrationHub, Automated Test Framework
 
 ## 💼 Experience
