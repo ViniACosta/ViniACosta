@@ -109,7 +109,7 @@ e, se quiser o card visual, descomente:
 
 ## 📫 Let's connect
 
-I'm open to **ServiceNow** and **Back-End Java** opportunities. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/viniciusfalves-costa) or [email](mailto:viniciusalves.pcosta@gmail.com).
+I'm open to **ServiceNow** opportunities. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/viniciusfalves-costa) or [email](mailto:viniciusalves.pcosta@gmail.com).
 
 <!-- DESCOMENTE quando tiver mais atividade pública (commits, PRs, projetos novos):
 <p align="center">
